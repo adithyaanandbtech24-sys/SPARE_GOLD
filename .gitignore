@@ -1,0 +1,13 @@
+# macOS & Xcode user/derived state
+.DS_Store
+*.xcuserdatad
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcresult
+.swiftpm/
+.build/
